@@ -4,7 +4,3 @@ dist
 *.log
 .vite
 
-# Playwright
-TESTS/playwright-report/
-TESTS/test-results/
-TESTS/blob-report/

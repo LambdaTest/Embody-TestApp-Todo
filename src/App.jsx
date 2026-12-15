@@ -6,7 +6,7 @@ const STORAGE_KEY = 'sample-todo-items'
 const FILTERS = ['All', 'Active', 'Completed']
 const UNDO_DURATION_MS = 5000
 
-// Vite injects the deploy base ('/New-Sample-To-Do/' in prod, '/' in dev).
+// Vite injects the deploy base ('/Embody-TestApp-Todo/' in prod, '/' in dev).
 const BASE = import.meta.env.BASE_URL
 
 // Map the current pathname to a route. Anything under <base>/Forms is the
